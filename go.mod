@@ -1,5 +1,5 @@
 module github.com/ninech/xmlrpc
 
-go 1.25
+go 1.25.0
 
-require golang.org/x/text v0.14.0
+require golang.org/x/text v0.39.0
